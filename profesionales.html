@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conecta Empleo - Profesionales</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pg="pro">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><a class="brand" href="index.html">Conecta Empleo</a>
+<nav aria-label="Segmentos" class="top" style="padding:0"><a href="index.html">Estudiantes</a><a href="profesionales.html" aria-current="page">Profesionales</a><a href="accesible.html">Vista accesible</a></nav></header>
+<nav class="sub" aria-label="Secciones"><a href="#sectores">Sectores</a><a href="#comparar">Comparar</a><a href="#requisitos">Requisitos</a><a href="#sectores">Perfil</a></nav>
+<main id="main"><p>Profesionales con experiencia que desean cambiar de sector</p>
+<h1>Andrés, estos sectores encajan con lo que ya sabes</h1>
+<section id="sectores" class="card" aria-labelledby="t1"><h2 id="t1">Sectores compatibles <span class="tag">Sugerido por IA</span></h2>
+<fieldset><legend>Mis habilidades (edítalas y se recalcula)</legend><label><input type="checkbox" name="hab" value="Planificación" checked> Planificación</label><label><input type="checkbox" name="hab" value="Comunicación" checked> Comunicación</label><label><input type="checkbox" name="hab" value="Liderazgo" checked> Liderazgo</label><label><input type="checkbox" name="hab" value="Datos" checked> Datos</label><label><input type="checkbox" name="hab" value="Creatividad"> Creatividad</label></fieldset>
+<div class="grid tres">
+<article class="card sector" data-h="Planificación,Liderazgo,Comunicación,Datos"><h3>Gestión de proyectos</h3><p>Afinidad <strong class="pct"></strong></p><div class="bar"><i></i></div><details><summary>¿Por qué este sector?</summary><p class="por"></p></details></article>
+<article class="card sector" data-h="Comunicación,Creatividad,Datos"><h3>Marketing digital</h3><p>Afinidad <strong class="pct"></strong></p><div class="bar"><i></i></div><details><summary>¿Por qué este sector?</summary><p class="por"></p></details></article>
+<article class="card sector" data-h="Comunicación,Liderazgo,Creatividad"><h3>Capacitación corporativa</h3><p>Afinidad <strong class="pct"></strong></p><div class="bar"><i></i></div><details><summary>¿Por qué este sector?</summary><p class="por"></p></details></article></div></section>
+<section id="comparar" class="card" aria-labelledby="t2"><h2 id="t2">Compara oportunidades</h2>
+<p><label for="mod">Modalidad</label> <select id="mod"><option value="todas">Todas</option><option value="Remoto">Remoto</option><option value="Híbrido">Híbrido</option></select> <label for="sueldo">Sueldo mínimo (S/)</label> <input id="sueldo" type="number" min="0" step="100" value="3500"></p>
+<p id="cuenta" class="msg" aria-live="polite"></p>
+<div class="tw"><table id="tabla"><thead><tr><th>Elegir</th><th>Puesto</th><th>Remuneración</th><th>Modalidad</th><th>Beneficios</th><th>Crecimiento</th></tr></thead><tbody>
+<tr data-m="Híbrido" data-s="4800"><td><input type="radio" name="of" value="1" aria-label="Elegir Analista TI"></td><td>Analista TI</td><td>S/ 4,800 (mayor)</td><td>Híbrido</td><td>Seguro</td><td>Alto</td></tr>
+<tr data-m="Remoto" data-s="4200"><td><input type="radio" name="of" value="2" aria-label="Elegir Marketing digital"></td><td>Marketing digital</td><td>S/ 4,200</td><td>Remoto</td><td>Horario flexible</td><td>Medio</td></tr>
+<tr data-m="Híbrido" data-s="3800"><td><input type="radio" name="of" value="3" aria-label="Elegir Coordinador de proyectos"></td><td>Coordinador de proyectos</td><td>S/ 3,800</td><td>Híbrido</td><td>Capacitaciones</td><td>Alto</td></tr></tbody></table></div></section>
+<section id="requisitos" class="card" aria-labelledby="t3"><h2 id="t3">Requisitos de la oferta elegida</h2>
+<ul id="reqs"><li>Elige una oferta para ver sus requisitos.</li></ul><p id="cumple" class="msg" aria-live="polite"></p>
+<button id="postular" class="btn p">Postular</button><div id="aviso" class="card" hidden role="alert"><p>Te falta al menos un requisito indispensable. Tú decides qué hacer.</p><button id="igual" class="btn">Postular de todos modos</button> <button id="cancel" class="btn">Volver</button></div><p id="res" class="msg" aria-live="polite"></p></section></main>
+<script src="js/app.js"></script></body></html>

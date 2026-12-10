@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conecta Empleo - Vista accesible</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pg="acc">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><a class="brand" href="index.html">Conecta Empleo</a>
+<nav aria-label="Segmentos" class="top" style="padding:0"><a href="index.html">Estudiantes</a><a href="profesionales.html">Profesionales</a><a href="accesible.html" aria-current="page">Vista accesible</a></nav></header>
+<div class="ajustes" role="group" aria-label="Ajustes de pantalla"><strong>Ajustes:</strong> <button id="aMenos" class="btn">A−</button><button id="aMas" class="btn">A+</button><button id="hcb" class="btn">Alto contraste</button><button id="leer" class="btn">Leer en voz alta</button><span id="msgAj" class="msg" aria-live="polite"></span></div>
+<main id="main"><h1>Rosa, busca empleo a tu ritmo</h1>
+<div class="grid tres"><a class="btn big" href="#buscar">Buscar empleo</a><a class="btn big" href="#post">Mis postulaciones</a><a class="btn big" href="#priv">Ayuda y privacidad</a></div>
+<section id="buscar" class="card" aria-labelledby="t1"><h2 id="t1">Buscar empleo <span class="tag">Voz con IA (simulación)</span></h2>
+<p><label for="q">¿Qué tipo de trabajo buscas?</label><br><input id="q" type="text" placeholder="Ejemplo: asistente administrativo"></p>
+<button id="dictar" class="btn">Dictar con voz</button><button id="buscarBtn" class="btn p">Buscar</button><p id="ent" class="msg" aria-live="polite"></p>
+<p>Si prefieres no usar la voz, escribe en el campo y pulsa Buscar.</p>
+<article id="res" class="card" hidden><h3>Asistente administrativo</h3><p>Lima · Remuneración: S/ 2,100 al mes</p><details><summary>¿Qué significa «remuneración»?</summary><p>Es el dinero que recibirás cada mes.</p></details></article></section>
+<div class="grid"><section id="post" class="card" aria-labelledby="t2"><h2 id="t2">Mi postulación</h2><ol class="pasos"><li>1. Recibida (completo)</li><li aria-current="step">2. En revisión (paso actual)</li><li>3. Entrevista (pendiente)</li></ol></section>
+<section id="priv" class="card" aria-labelledby="t3"><h2 id="t3">Mis datos</h2><p><label><input type="checkbox" id="cvv" checked> Permitir que las empresas vean mi CV</label></p><p id="cvm" class="msg" aria-live="polite"></p><details><summary>¿Quién puede ver mis datos?</summary><p>Solo las empresas verificadas, y solo si esta casilla está marcada. Puedes quitarla cuando quieras.</p></details></section></div></main>
+<script src="js/app.js"></script></body></html>

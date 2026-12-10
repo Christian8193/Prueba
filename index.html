@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conecta Empleo - Estudiantes</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pg="est">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><a class="brand" href="index.html">Conecta Empleo</a>
+<nav aria-label="Segmentos" class="top" style="padding:0"><a href="index.html" aria-current="page">Estudiantes</a><a href="profesionales.html">Profesionales</a><a href="accesible.html">Vista accesible</a></nav></header>
+<nav class="sub" aria-label="Secciones"><a href="#ruta">Inicio</a><a href="#ruta">Mi ruta</a><a href="#guardados">Guardados</a><a href="#perfil">Perfil</a></nav>
+<main id="main"><p>Estudiantes universitarios y recién egresados</p>
+<h1>Hola, Camila. Esta es tu ruta de la semana</h1>
+<div class="grid"><section id="ruta" class="card" aria-labelledby="t1"><h2 id="t1">Tu ruta de competencias <span class="tag">Sugerido por IA</span></h2>
+<p>Elige tus intereses. Nada se agrega sin tu aprobación.</p>
+<fieldset><legend>Filtrar por interés</legend><label><input type="checkbox" name="int" value="datos" checked> Datos</label><label><input type="checkbox" name="int" value="mkt" checked> Marketing</label><label><input type="checkbox" name="int" value="dev"> Desarrollo</label></fieldset>
+<article class="card curso" data-tag="datos"><h3>Excel avanzado</h3><p>Duración: 6 h · Avance: 20%</p><div class="bar"><i style="width:20%"></i></div>
+<details><summary>¿Por qué me lo sugieren?</summary><p>Tus ofertas guardadas piden análisis de datos y manejo de Excel.</p></details>
+<button class="btn p agregar">Agregar a mi ruta</button><button class="btn descartar">Descartar</button><button class="btn deshacer" hidden>Deshacer</button><p class="msg" aria-live="polite"></p></article>
+<article class="card curso" data-tag="mkt"><h3>Redes sociales para marketing</h3><p>Duración: 4 h · Avance: 0%</p><div class="bar"><i style="width:0"></i></div>
+<details><summary>¿Por qué me lo sugieren?</summary><p>Una de tus ofertas guardadas es de asistente de marketing.</p></details>
+<button class="btn p agregar">Agregar a mi ruta</button><button class="btn descartar">Descartar</button><button class="btn deshacer" hidden>Deshacer</button><p class="msg" aria-live="polite"></p></article>
+<p class="msg">La IA aquí es una simulación, sin datos reales.</p></section>
+<section id="guardados" class="card" aria-labelledby="t2"><h2 id="t2">Oportunidades guardadas</h2>
+<article class="card guardada"><h3>Practicante de datos</h3><p>Híbrido · Cierra el 10 dic · <strong>Faltan 3 días</strong></p><button class="btn p rec" aria-pressed="false">Recordarme</button></article>
+<article class="card guardada"><h3>Asistente de marketing</h3><p>Remoto · Cierra el 19 dic · <strong>Faltan 12 días</strong></p><button class="btn p rec" aria-pressed="false">Recordarme</button></article></section></div>
+<section id="perfil" class="card" aria-labelledby="t3"><h2 id="t3">Postular con tu perfil</h2>
+<form id="formPost" novalidate><p><label for="nom">Nombre</label><br><input id="nom" type="text" value="Camila Pérez" readonly></p>
+<p><label for="correo">Correo</label><br><input id="correo" type="email" placeholder="nombre@correo.com" aria-describedby="errCorreo"><span id="errCorreo" class="msg err" role="alert"></span></p>
+<p><strong>CV:</strong> CV_Camila.pdf (ya cargado)</p>
+<button id="enviar" class="btn p" type="submit">Enviar postulación</button><p id="estado" class="msg" aria-live="polite">Estado: sin enviar</p></form></section></main>
+<script src="js/app.js"></script></body></html>
